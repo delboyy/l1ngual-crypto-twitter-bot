@@ -59,10 +59,18 @@ pnpm dev
 
 
 📌 Roadmap
+
  Automate posting to Twitter/X
+ 
  Add more crypto news sources
+ 
  Support multiple AI models with fallback
+ 
  Deploy with a cloud scheduler
+
+
+
+
 
 
 📄 License
@@ -70,3 +78,4 @@ MIT License — feel free to use and modify.
 
 
 Auther - me nathan AKA delboy
+
