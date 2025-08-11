@@ -7,6 +7,8 @@
     "dev": "tsx src/index.ts",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
+    "post:once": "tsx src/index.ts --post",
+    "post:schedule": "tsx src/run/schedule.ts",
     "format": "prettier --write .",
     "lint": "eslint ."
   },
@@ -18,14 +20,17 @@
     "axios": "^1.11.0",
     "dotenv": "^17.2.1",
     "jsdom": "^26.1.0",
+    "node-cron": "^3.0.3",
     "openai": "^5.12.2",
     "rss-parser": "^3.13.0",
     "tsx": "^4.20.3",
+    "twitter-api-v2": "^1.24.0",
     "typescript": "^5.9.2",
     "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/node": "^24.2.1",
+    "@types/node-cron": "^3.0.11",
     "@typescript-eslint/eslint-plugin": "^8.39.0",
     "@typescript-eslint/parser": "^8.39.0",
     "eslint": "^9.33.0",

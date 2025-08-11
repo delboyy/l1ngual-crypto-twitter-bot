@@ -18,7 +18,7 @@ export const FEED_SOURCES: FeedSource[] = [
   { name: "The Block", url: "https://www.theblock.co/rss.xml", credibility: 4 },
   {
     name: "Coinbase Blog",
-    url: "https://www.coinbase.com/blog/rss.xml",
+    url: "https://www.coinbase.com/blog/rss",
     credibility: 3,
   },
   {

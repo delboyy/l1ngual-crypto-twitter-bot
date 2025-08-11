@@ -79,3 +79,22 @@ MIT License — feel free to use and modify.
 
 Auther - me nathan AKA delboy
 
+
+# L1ngual Twitter Bot
+
+## Quick start
+
+1. Copy `.env.example` to `.env` and fill values.
+2. Install dependencies: `pnpm i`
+3. Dry run: `pnpm dev` (no posting)
+4. Post once: `pnpm run post:once`
+5. Schedule daily posting: `pnpm run post:schedule`
+
+## Env
+
+See `.env.example` for all keys. Required for posting:
+- `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`
+- `POST_TIMEZONE` (default `UTC`), `POST_CRON` (default `0 13 * * *`)
+- Summaries: set `PROVIDER` and relevant API keys.
+
+
